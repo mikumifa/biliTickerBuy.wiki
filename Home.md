@@ -3,8 +3,3 @@
 
 使用说明书 [点我前往使用说明书](https://mikumifa.github.io/2023/11/10/B%E7%AB%99%E4%BC%9A%E5%91%98%E8%B4%AD%E6%BC%AB%E5%B1%95%E6%8A%A2%E7%A5%A8%E4%BD%BF%E7%94%A8/)
 
-
- 
-B站热门漫展的票可能会有滑块验证, 有关滑块验证的更新请看 [滑块更新wiki](https://github.com/mikumifa/biliTickerBuy/wiki/%E6%BB%91%E5%9D%97%E9%AA%8C%E8%AF%81)
-
-抢票逻辑描述, 请看 [抢票逻辑wiki](https://github.com/mikumifa/biliTickerBuy/wiki/%E6%8A%A2%E7%A5%A8%E9%80%BB%E8%BE%91)
