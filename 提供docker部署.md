@@ -15,12 +15,12 @@ cd biliTickerBuy
 构建 Docker 镜像：
 
 ```
-docker build -t biliTickerBuy .
+docker build -t bilitickerbuy .
 ```
 
 运行 Docker 容器（自行修改端口号）：
 
 ```
-docker run -d -p 7890:7890 biliTickerBuy
+docker run -d -p 7860:7860 --name bilitickerbuy_container bilitickerbuy
 ```
 
