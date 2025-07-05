@@ -84,6 +84,6 @@ MacOS/Linux/Docker特殊的部分到此完结，更多教程请前往：https://
 
 确保您现在使用docker成功运行了项目
 
-现在，打开[RealVNC](https://www.realvnc.com/en/connect/download/viewer/)并创建一个新的VNC链接，地址填入[localhost:5900](localhost:5900)，没有密码，链接后照常点击登录，您会在VNC客户端上看到弹出的浏览器和二维码。
+现在，打开您的VNC客户端并创建一个新的VNC链接，地址填入[localhost:5900](localhost:5900)，没有密码，链接后照常点击登录，您会在VNC客户端上看到弹出的浏览器和二维码。
 
 </details>
